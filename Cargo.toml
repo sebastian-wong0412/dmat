@@ -1,0 +1,10 @@
+[package]
+name = "dmat"
+version = "0.1.0"
+edition = "2024"
+description = "A command-line tool for measuring the time between today and a given date."
+license = "MIT"
+repository = "https://github.com/sebastian-wong0412/dmat"
+
+[dependencies]
+chrono = "0.4.46"
